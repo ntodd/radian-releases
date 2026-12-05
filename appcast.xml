@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Radian for macOS</title><item><title>Radian build 52</title><sparkle:version>52</sparkle:version><sparkle:shortVersionString>0.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><enclosure sparkle:edSignature="d0O1L4wF2slF7xKkUPauUkTplofJkXOnudUaZ6Fz5z7uOpo8bEwb4B/nGfw3HZo+BdqOPlNNNc7kGNPdYNC0Cw==" url="https://github.com/ntodd/radian-releases/releases/download/untagged-5eea68d0187d942838e8/Radian-52.dmg" length="6371774" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: 0iYSazG2eBtX6Sas+aDuBYBszLNrSCeiOhugJpMHSSXymQqnlVwIZIRxqVLQDg4YqiNkgMXprYiTmawePpbYBQ==
-length: 931
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Radian for macOS</title><item><title>Radian build 53</title><sparkle:version>53</sparkle:version><sparkle:shortVersionString>0.1</sparkle:shortVersionString><sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion><enclosure sparkle:edSignature="JUsAnE4Yl4smiQjtshJERhDKMnuIStUsGXPKMFY+hogg2kLXTkl/bWICbrT7S1Iaxct9BCXB2J5/6J8dMXWaCw==" url="https://github.com/ntodd/radian-releases/releases/download/build-53/Radian-53.dmg" length="6415478" type="application/octet-stream"></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: uZOh4NZY9ci7tMrEHsZPssAlfI9ThSP5PJ84mx0sRBNh/96iJlIrVhsFgfgqFg+EYVF5q73MbkZvtKBiuJXbBQ==
+length: 910
 -->
